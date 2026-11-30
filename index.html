@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NW5CVK79');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ready to Cook Marinated Seafood in Hinjewadi | The Marinated Co.</title>
@@ -151,6 +158,21 @@
   .benefit h3{font-size:17px;font-weight:600;font-family:'Inter',sans-serif;margin-bottom:4px;}
   .benefit p{font-size:14.5px;color:var(--cream-dim);}
 
+  /* Reviews */
+  .review-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:6px;scrollbar-width:none;}
+  .review-grid::-webkit-scrollbar{display:none;}
+  .review-nav{display:none;justify-content:flex-end;gap:10px;margin:-20px 0 18px;}
+  @media (min-width:700px){.review-nav{display:flex;}}
+  .review-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--cream);font-size:18px;cursor:pointer;}
+  .review-nav button:hover{background:rgba(244,237,225,0.06);}
+  .review-nav button:focus-visible,.review-grid:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+  .review{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--line);border-radius:4px;padding:22px;background:var(--charcoal-2);margin:0;display:flex;flex-direction:column;}
+  @media (min-width:700px){.review{flex-basis:340px;}}
+  .review .stars{color:var(--gold);letter-spacing:2px;font-size:15px;margin-bottom:12px;}
+  .review blockquote{margin:0 0 16px;font-size:15.5px;line-height:1.6;color:var(--cream);flex-grow:1;}
+  .review figcaption{font-size:13px;color:var(--cream-dim);}
+  .review figcaption span{color:var(--gold-soft);}
+
   /* How it works */
   .steps{background:var(--charcoal-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
   .step-list{display:flex;flex-direction:column;gap:0;}
@@ -163,9 +185,9 @@
   .step h3{font-size:18px;font-weight:600;font-family:'Inter',sans-serif;}
 
   /* Local delivery */
-  .delivery{text-align:left;}
-  .delivery .sec-head{max-width:44ch;margin-bottom:26px;}
-  .delivery p.body{color:var(--cream-dim);font-size:16px;max-width:48ch;margin-bottom:30px;}
+  .delivery{text-align:center;}
+  .delivery .sec-head{max-width:44ch;margin:0 auto 26px;}
+  .delivery p.body{color:var(--cream-dim);font-size:16px;max-width:48ch;margin:0 auto 30px;}
 
   /* Final CTA */
   .final{
@@ -179,10 +201,10 @@
   .final .btn{max-width:340px;margin:0 auto;font-size:17px;}
 
   /* Footer */
-  footer{padding:40px 0 56px;}
+  footer{padding:40px 0 56px;text-align:center;}
   footer .brandmark{margin-bottom:8px;}
   footer p{color:var(--cream-dim);font-size:14px;}
-  .foot-links{margin-top:18px;display:flex;gap:18px;flex-wrap:wrap;}
+  .foot-links{margin-top:18px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;}
   .foot-links a{font-size:14px;color:var(--cream-dim);border-bottom:1px solid var(--line);padding-bottom:2px;}
   .foot-links a:hover{color:var(--gold);border-color:var(--gold);}
 
@@ -203,6 +225,10 @@
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NW5CVK79"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <header class="hero">
   <div class="hero-media"></div>
@@ -321,6 +347,27 @@
   </div>
 </section>
 
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Reviews</div>
+      <h2>What our customers say</h2>
+    </div>
+    <div class="review-nav">
+      <button type="button" data-rev="prev" aria-label="Previous review">←</button>
+      <button type="button" data-rev="next" aria-label="Next review">→</button>
+    </div>
+    <div class="review-grid" id="reviewTrack" role="region" aria-label="Customer reviews" tabindex="0">
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The Marinated Co. is pure cheat-code energy! Pull prawns or fish straight from the freezer, toss in the pan, and boom—instant coastal vibes in minutes…</blockquote><figcaption>Rajeshwari H. · <span>Google review</span></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>It’s easy to cook, just open and fry, no extra work needed, it really helped us on lazy weekend.</blockquote><figcaption>Satishkumar B. · <span>Google review</span></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Great taste and mess free cooking. Always go to trusted partners.</blockquote><figcaption>Gayatri M. · <span>Google review</span></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>A must try!! Excellent quality and really good in taste.</blockquote><figcaption>Abhay B. · <span>Google review</span></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Must order!! I really liked the taste and packaging.</blockquote><figcaption>Hitesh V. · <span>Google review</span></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>It was so good!</blockquote><figcaption>Saloni C. · <span>Google review</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="steps" id="how">
   <div class="wrap">
     <div class="sec-head">
@@ -364,6 +411,7 @@
     <p>Hinjewadi, Pune</p>
     <div class="foot-links">
       <a href="https://wa.me/message/WISMEE5JCIBPN1" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/themarinatedco" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
 </footer>
@@ -372,5 +420,9 @@
   <a class="btn" href="https://wa.me/message/WISMEE5JCIBPN1" target="_blank" rel="noopener">Order on WhatsApp</a>
 </div>
 
+<script>
+(function(){var g=document.getElementById('reviewTrack');if(!g)return;
+document.querySelectorAll('[data-rev]').forEach(function(b){b.addEventListener('click',function(){var c=g.querySelector('.review');var step=c?c.offsetWidth+16:300;g.scrollBy({left:(b.getAttribute('data-rev')==='next'?1:-1)*step,behavior:'smooth'});});});})();
+</script>
 </body>
 </html>
